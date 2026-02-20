@@ -1,5 +1,5 @@
 
-# react-native-wowza-gocoder
+# ofxEdsdk
 ![Platform](https://img.shields.io/badge/platform-react--native%20%5Bios%20%26%20android%5D-blue.svg)
 ![License](https://img.shields.io/npm/l/express.svg)
 ![Release](https://img.shields.io/badge/version-1.0.5-lightgrey.svg)
@@ -9,11 +9,11 @@ This is a Native Module for React Native that allows integration of Wowza's GoCo
 
 ## Getting started
 
-`$ npm install react-native-wowza-gocoder --save`
+`$ npm install ofxEdsdk --save`
 
 ### Mostly automatic installation
 
-`$ react-native link react-native-wowza-gocoder`
+`$ react-native link ofxEdsdk`
 
 ### Manual installation
 
@@ -21,7 +21,7 @@ This is a Native Module for React Native that allows integration of Wowza's GoCo
 #### iOS
 
 1. In XCode, in the project navigator, right click `Libraries` ➜ `Add Files to [your project's name]`
-2. Go to `node_modules` ➜ `react-native-wowza-gocoder` and add `RNWowzaBroadcaster.xcodeproj`
+2. Go to `node_modules` ➜ `ofxEdsdk` and add `RNWowzaBroadcaster.xcodeproj`
 3. In XCode, in the project navigator, select your project. Add `libRNWowzaBroadcaster.a` to your project's `Build Phases` ➜ `Link Binary With Libraries`
 4. Run your project (`Cmd+R`)<
 
@@ -36,17 +36,17 @@ This is a Native Module for React Native that allows integration of Wowza's GoCo
   - Add `new RNWowzaBroadcasterPackage()` to the list returned by the `getPackages()` method
 2. Append the following lines to `android/settings.gradle`:
   	```
-  	include ':react-native-wowza-gocoder'
-  	project(':react-native-wowza-gocoder').projectDir = new File(rootProject.projectDir, 	'../node_modules/react-native-wowza-gocoder/android')
+  	include ':ofxEdsdk'
+  	project(':ofxEdsdk').projectDir = new File(rootProject.projectDir, 	'../node_modules/ofxEdsdk/android')
   	```
 3. Insert the following lines inside the dependencies block in `android/app/build.gradle`:
   	```
-      compile project(':react-native-wowza-gocoder')
+      compile project(':ofxEdsdk')
   	```
 
 ##### Post installation Android
-1. After obtaining WowzaGoCoderSDK aar file, add it to your nodemodules/react-native-wowza-gocoder to the libs directory(create it if needed), it's also need to add the dependency on your main app, add the aar file to libs directory(create it if needed). 
-2. Then add the following lines to both build.gradle files, on nodemodules/react-native-wowza-gocoder and app/build.gradle
+1. After obtaining WowzaGoCoderSDK aar file, add it to your nodemodules/ofxEdsdk to the libs directory(create it if needed), it's also need to add the dependency on your main app, add the aar file to libs directory(create it if needed). 
+2. Then add the following lines to both build.gradle files, on nodemodules/ofxEdsdk and app/build.gradle
 ``` build.gradle
     repositories {
         flatDir {
@@ -70,7 +70,7 @@ This is a Native Module for React Native that allows integration of Wowza's GoCo
 ## Usage
 
 1. Import the module
-`import BroadcastView from 'react-native-wowza-gocoder';`
+`import BroadcastView from 'ofxEdsdk';`
 2. Set a config
   ```javascript
   const config ={
@@ -166,7 +166,7 @@ This is a Native Module for React Native that allows integration of Wowza's GoCo
 
 Install and link dependencies
 ```
-cd react-native-wowza-gocoder/example
+cd ofxEdsdk/example
 npm install
 react-native-link
 ```
