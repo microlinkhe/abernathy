@@ -1,5 +1,5 @@
 
-# ofxEdsdk
+# Headroom
 ![Platform](https://img.shields.io/badge/platform-react--native%20%5Bios%20%26%20android%5D-blue.svg)
 ![License](https://img.shields.io/npm/l/express.svg)
 ![Release](https://img.shields.io/badge/version-1.0.5-lightgrey.svg)
